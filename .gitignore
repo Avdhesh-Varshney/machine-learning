@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# assessment brief (not part of the solution)
+Freight_Rate_ML_Assessment.pdf
